@@ -6,7 +6,7 @@
 
 Full-stack developer based in Portugal, focused on building production-ready systems across web, desktop, and mobile with React, Node.js, and TypeScript.
 
-I replaced a 10+ year legacy PHP platform in 6 months as an intern — sole developer, from database schema to production deployment. That system is currently processing ~100 repairs/month for a live team.
+I once replaced a 10+ year legacy PHP platform in 6 months, solo — from database schema to deployment, for a live team of technicians. That's the standard I hold every project to: built to last, not just to demo.
 
 Most of my work lives in monorepos. I like sharing typed business logic across platforms and keeping everything consistent from the database layer to the UI.
 
