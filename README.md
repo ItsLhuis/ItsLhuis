@@ -1,7 +1,12 @@
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
   <img alt="Luis Rodrigues, Full-Stack Developer. TypeScript, React, Node.js." src="assets/header-light.svg" width="100%">
+</picture> -->
+
+<picture>
+  <source srcset="banner.png">
+  <img alt="Luis Rodrigues, Full-Stack Developer. TypeScript, React, Node.js." src="banner.png" width="100%">
 </picture>
 
 I'm Luis, a full-stack developer based in the Porto area, Portugal. I build web, desktop and mobile apps with TypeScript, React and Node.js, with as much care for the user interface as for the code.
